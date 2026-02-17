@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>500GB External HDD – Official Store</title>
+
+<style>
+body {font-family: Arial, sans-serif; margin:0; background:#f5f5f5;}
+header {background:#111827; color:white; padding:18px; text-align:center;}
+header h1 {margin:0; font-size:1.5rem;}
+.container {max-width:650px; margin:auto; padding:12px;}
+.card {background:white; padding:16px; border-radius:10px; box-shadow:0 1px 4px rgba(0,0,0,0.08); margin-bottom:12px;}
+.price {font-size:1.8rem; font-weight:bold; color:#e11d48;}
+.old-price {text-decoration:line-through; color:#999; font-size:0.95rem;}
+.badge {display:inline-block; background:#fef3c7; color:#92400e; padding:5px 10px; border-radius:6px; font-size:0.8rem; font-weight:bold; margin-bottom:8px;}
+.urgent {background:#fff1f2; color:#e11d48; padding:10px; border-radius:6px; font-weight:bold; margin-bottom:8px;}
+form {display:grid; gap:10px;}
+input, textarea, select {padding:12px; border:1px solid #ddd; border-radius:6px; font-size:14px;}
+button {background:#111827; color:white; border:none; padding:15px; border-radius:8px; font-size:1rem; font-weight:bold; cursor:pointer;}
+button:hover {background:#000;}
+.buyers {font-size:0.85rem; color:#555;}
+.countdown {font-weight:bold; color:#e11d48;}
+.messenger-btn {display:block; text-align:center; background:#0084ff; color:white; padding:12px; border-radius:8px; font-weight:bold; text-decoration:none; margin-top:8px;}
+footer {text-align:center; padding:15px; font-size:0.75rem; color:#777;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>All About Sounds PH</h1>
+<p>500GB External HDD – Ready to Plug & Play</p>
+</header>
+
+<div class="container">
+
+<!-- Product Info -->
+<div class="card">
+<span class="badge">Official Store • Best Seller</span>
+<h2>500GB External HDD with 60,000+ Songs</h2>
+<div class="price">₱1,500 <span class="old-price">₱3,500</span></div>
+<p>🚚 FREE SHIPPING | Cash on Delivery</p>
+<p><b>📍 Iloilo Based Seller</b></p>
+<div class="urgent">⚠️ Only <span id="slots">5</span> slots left today!</div>
+<p class="countdown">Sale ends in: <span id="timer">06:00:00</span></p>
+</div>
+
+<!-- Product Inclusions -->
+<div class="card">
+<h3>Product Inclusions</h3>
+<ul>
+<li>✔️ 500GB External Hard Drive</li>
+<li>✔️ 60,000+ Songs (Disco, Party, Events, DJ)</li>
+<li>✔️ High Quality 320kbps Audio</li>
+<li>✔️ FREE DJ Apps Included</li>
+<li>✔️ Plug & Play – Ready to Use</li>
+</ul>
+</div>
+
+<!-- Reviews (Original text version) -->
+<div class="card">
+<h3>⭐ Customer Reviews</h3>
+<p>⭐⭐⭐⭐⭐ Legit seller! Fast delivery</p>
+<p>⭐⭐⭐⭐⭐ Complete songs, worth the price</p>
+<p>⭐⭐⭐⭐⭐ Highly recommended for events & DJ</p>
+</div>
+
+<!-- Delivery -->
+<div class="card">
+<h3>Delivery Time</h3>
+<ul>
+<li>3–5 Days Luzon</li>
+<li>2–3 Days Visayas</li>
+<li>4–8 Days Mindanao</li>
+</ul>
+<p><b>DTI & BIR Registered Seller</b></p>
+</div>
+
+<!-- Checkout -->
+<div class="card">
+<h3>Checkout</h3>
+<p class="buyers">⚡ <b id="buyerCount">18</b> people are checking out</p>
+
+<form id="orderForm" action="https://formsubmit.co/solenjerllyn04@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New HDD Order!">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://www.facebook.com/allaboutsoundsphmain">
+
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="tel" name="phone" placeholder="Mobile Number" required>
+<textarea name="address" placeholder="Complete Address" required></textarea>
+<input type="text" name="landmark" placeholder="Nearest Landmark" required>
+
+<select name="payment">
+<option>Cash on Delivery (COD)</option>
+</select>
+
+<button type="submit">PLACE ORDER</button>
+</form>
+
+<p id="successMsg" style="display:none; color:green; font-weight:bold; margin-top:10px;">
+Thank you! Opening Messenger...
+</p>
+
+<a class="messenger-btn" href="https://m.me/allaboutsoundsphmain" target="_blank">
+Message us on Messenger
+</a>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 All About Sounds PH
+</footer>
+
+<script>
+// Random slots (3–5)
+document.getElementById('slots').innerText = Math.floor(Math.random()*3)+3;
+
+// Buyer counter
+let count = 18;
+setInterval(()=>{
+count += Math.floor(Math.random()*2);
+document.getElementById('buyerCount').innerText = count;
+},5000);
+
+// Countdown (6 hours)
+let seconds = 21600;
+setInterval(()=>{
+seconds--;
+let h = String(Math.floor(seconds/3600)).padStart(2,'0');
+let m = String(Math.floor((seconds%3600)/60)).padStart(2,'0');
+let s = String(seconds%60).padStart(2,'0');
+document.getElementById('timer').innerText = `${h}:${m}:${s}`;
+},1000);
+
+// Open Messenger after submit
+document.getElementById('orderForm').addEventListener('submit', function(){
+setTimeout(()=>{
+window.open("https://m.me/allaboutsoundsphmain", "_blank");
+},1500);
+});
+</script>
+
+</body>
+</html>
